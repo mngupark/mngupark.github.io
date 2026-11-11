@@ -1,417 +1,302 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Mingyu Park">
 
     <title>Mingyu Park</title>
 
-    <meta name="author" content="Mingyu Park">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Apply saved theme before first paint (default: light) to avoid a flash. -->
+    <script>
+      (function () {
+        var theme = 'light';
+        try { theme = localStorage.getItem('theme') || 'light'; } catch (e) {}
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+
     <link rel="shortcut icon" href="assets/img/icon/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
-    <script type="text/javascript" src="https://www.maths.nottingham.ac.uk/plp/pmadw/LaTeXMathML.js"></script>
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <script src="https://www.maths.nottingham.ac.uk/plp/pmadw/LaTeXMathML.js"></script>
+
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-0124JN7YV0"></script>
     <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-0124JN7YV0');
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-0124JN7YV0');
     </script>
-
   </head>
 
   <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <p class="name" style="text-align: center;">
-                  Mingyu Park
-                </p>
-                <p>Hi! I am Mingyu Park. I am a post-master's researcher at <a href="https://www.etri.re.kr/eng/main/main.etri">ETRI</a> in South Korea.
-                  Previously, I earned M.S. from <a href="https://robots.kaist.ac.kr/english/main">KAIST</a>, where I was advised by <a href="https://sites.google.com/site/donghwanleehome/pi">Prof. Donghwan Lee</a>.
-                </p>
-                <p>
-                  My research goal is to build <b>robot learning foundations</b> that generalize across diverse <i>environments and tasks</i>, enabling robots to replace everyday chores with true autonomy.
-                  To achieve this goal, I investigate algorithms for <i>reinforcement learning, imitation learning, and self-supervised representation learning</i>.
-                </p>
-                <p style="text-align:center">
-                  <a href="mailto:mngupark@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=Gmail&logoColor=white"/></a> &nbsp;&nbsp;
-                  <a href="data/CV_Mingyu_Park.pdf"><img src="https://img.shields.io/badge/CV-111111?style=flat&logo=Read.cv&logoColor=white"/></a> &nbsp;&nbsp;
-                  <a href="https://scholar.google.com/citations?user=G7yiDacAAAAJ&hl=en"><img src="https://img.shields.io/badge/Scholar-4285F4?style=flat&logo=GoogleScholar&logoColor=white"></a> &nbsp;&nbsp;
-                  <a href="https://www.linkedin.com/in/mngupark/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=LinkedIn&logoColor=white"></a> &nbsp;&nbsp;
-                  <a href="https://x.com/mngupark"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=X&logoColor=white"></a> &nbsp;&nbsp;
-                  <a href="https://github.com/mngupark/"><img src="https://img.shields.io/badge/Github-181717?style=flat&logo=Github&logoColor=white"></a>
-                </p>
-              </td>
-              <td style="padding:2.5%;width:40%;max-width:40%">
-                <a href="assets/img/MingyuPark.jpg"><img style="width:80%;max-width:80%;object-fit: cover; border-radius: 50%;" alt="profile photo" src="assets/img/MingyuPark.jpg" class="hoverZoomLink"></a>
-              </td>
-            </tr>
-          </tbody></table>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <span class="icon-moon" aria-hidden="true">🌙</span>
+      <span class="icon-sun" aria-hidden="true">☀️</span>
+    </button>
+    <script>
+      document.querySelector('.theme-toggle').addEventListener('click', function () {
+        var root = document.documentElement;
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+      });
+    </script>
 
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-                <h2>Recent News 📣</h2>
-              </td>
-            </tr>
-            <tr>
-              <td style="padding-left:30px;width:100%;vertical-align:middle">
-                <p style="display:list-item;list-style:disc inside;margin-top:5px;margin-bottom:5px;">(Sep., 2026) <a href="#vigor">VIGOR</a> is accepted by NeurIPS 2026!</p>
-                <p style="display:list-item;list-style:disc inside;margin-top:5px;margin-bottom:5px;">(Sep., 2025) <a href="#psqn">PSQN</a> is accepted by NeurIPS 2025!</p>
-                <p style="display:list-item;list-style:disc inside;margin-top:5px;margin-bottom:5px;">(Sep., 2025) I started working as a Post-master's researcher at ETRI!</p>
-                <p style="display:list-item;list-style:disc inside;margin-top:5px;margin-bottom:5px;">(Feb., 2025) I graduated the Master's degree with the robotics program at KAIST!</p>
-              </td>
-            </tr>
-          </tbody></table>
+    <main class="container">
 
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
-              <h2>Publications</h2>
-            </td>
-          </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody></tbody>
+      <!-- ================= Intro ================= -->
+      <header class="intro">
+        <div class="intro-text">
+          <h1 class="name">Mingyu Park</h1>
+          <p>Hi! I am Mingyu Park. I am a post-master's researcher at <a href="https://www.etri.re.kr/eng/main/main.etri">ETRI</a> in South Korea.
+            Previously, I earned M.S. from <a href="https://robots.kaist.ac.kr/english/main">KAIST</a>, where I was advised by <a href="https://sites.google.com/site/donghwanleehome/pi">Prof. Donghwan Lee</a>.
+          </p>
+          <p>
+            My research goal is to build <b>robot learning foundations</b> that generalize across diverse <i>environments and tasks</i>, enabling robots to replace everyday chores with true autonomy.
+            To achieve this goal, I investigate algorithms for <i>reinforcement learning, imitation learning, and self-supervised representation learning</i>.
+          </p>
+          <nav class="social-links">
+            <a href="mailto:mngupark@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=Gmail&logoColor=white" alt="Email"></a>
+            <a href="data/CV_Mingyu_Park.pdf"><img src="https://img.shields.io/badge/CV-111111?style=flat&logo=Read.cv&logoColor=white" alt="CV"></a>
+            <a href="https://scholar.google.com/citations?user=G7yiDacAAAAJ&hl=en"><img src="https://img.shields.io/badge/Scholar-4285F4?style=flat&logo=GoogleScholar&logoColor=white" alt="Google Scholar"></a>
+            <a href="https://www.linkedin.com/in/mngupark/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=LinkedIn&logoColor=white" alt="LinkedIn"></a>
+            <a href="https://x.com/mngupark"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=X&logoColor=white" alt="X"></a>
+            <a href="https://github.com/mngupark/"><img src="https://img.shields.io/badge/Github-181717?style=flat&logo=Github&logoColor=white" alt="GitHub"></a>
+          </nav>
+        </div>
+        <a class="intro-photo" href="assets/img/MingyuPark.jpg">
+          <img class="profile-photo" src="assets/img/MingyuPark.jpg" alt="profile photo">
+        </a>
+      </header>
 
-            <!-- <tr onmouseout="smerf_stop()" onmouseover="smerf_start()">
-              <td style="padding:20px;width:25%;vertical-align:middle">
-                <div class="one">
-                  <div class="two" id='smerf_image'><video  width=100% muted autoplay loop>
-                  <source src="assets/img/smerf.mp4" type="video/mp4">
-                  Your browser does not support the video tag.
-                  </video></div>
-                  <img src='assets/img/smerf.jpg' width=100%>
-                </div>
-                <script type="text/javascript">
-                  function smerf_start() {
-                    document.getElementById('smerf_image').style.opacity = "1";
-                  }
+      <!-- ================= News ================= -->
+      <section class="section">
+        <h2 class="section-title">Recent News 📣</h2>
+        <ul class="news-list">
+          <li><span class="news-date">(Sep., 2026)</span> <a href="#vigor">VIGOR</a> is accepted by NeurIPS 2026!</li>
+          <li><span class="news-date">(Sep., 2025)</span> <a href="#psqn">PSQN</a> is accepted by NeurIPS 2025!</li>
+          <li><span class="news-date">(Sep., 2025)</span> I started working as a Post-master's researcher at ETRI!</li>
+          <li><span class="news-date">(Feb., 2025)</span> I graduated the Master's degree with the robotics program at KAIST!</li>
+        </ul>
+      </section>
 
-                  function smerf_stop() {
-                    document.getElementById('smerf_image').style.opacity = "0";
-                  }
-                  smerf_stop()
-                </script>
-              </td>
-              <td style="padding:20px;width:75%;vertical-align:middle">
-                <a href="https://smerf-3d.github.io/">
-                  <span class="papertitle">SMERF: Streamable Memory Efficient Radiance Fields for Real-Time Large-Scene Exploration</span>
-                </a>
-                <br>
-            <a href="http://www.stronglyconvex.com/about.html">Daniel Duckworth*</a>,
-            <a href="https://phogzone.com/">Peter Hedman*</a>,
-            <a href="https://creiser.github.io/">Christian Reiser</a>,
-            <a href="">Peter Zhizhin</a>,
-            <a href="">Jean-François Thibert</a>,
-                <a href="https://lucic.ai/">Mario Lučić</a>,
-                <a href="https://szeliski.org/">Richard Szeliski</a>,
-            <strong>Jonathan T. Barron</strong>
-                <br>
-                <em>arXiv</em>, 2023
-                <br>
-                <a href="https://smerf-3d.github.io/">project page</a>
-                /
-                <a href="https://www.youtube.com/watch?v=zhO8iUBpnCc">video</a>
-                /
-                <a href="https://arxiv.org/abs/2312.07541">arXiv</a>
-                <p></p>
-                <p>
-                Distilling a Zip-NeRF into a tiled set of MERFs lets you fly through radiance fields on laptops and smartphones at 60 FPS.
-                </p>
-              </td>
-            </tr> -->
-            
-            <tr bgcolor="#ffffd0">
-              <td style="padding:20px;width:25%;vertical-align:middle">
-                <div class="one" onmouseout="vigor_stop()" onmouseover="vigor_start()">
-                  <div class="two" id='vigor_image'><video width="100%" height="100%" object-fit="cover" muted autoplay loop>
-                    <source src="assets/img/vigor.mp4" type="video/mp4">
-                      Your browser does not support the video tag.
-                    </video>
-                  </div>
-                  <img src='assets/img/vigor.png' width="100%" height="100%" object-fit="cover">
-                </div>
-                <script type="text/javascript">
-                  function vigor_start() {
-                    document.getElementById('vigor_image').style.opacity = "1";
-                  }
+      <!-- ================= Publications ================= -->
+      <section class="section">
+        <h2 class="section-title">Publications</h2>
 
-                  function vigor_stop() {
-                    document.getElementById('vigor_image').style.opacity = "0";
-                  }
-                  vigor_stop()
-                </script>
-              </td>
-              <td style="padding:20px;width:75%;vertical-align:middle">
-                <a href="http://vigor-gen.github.io">
-                  <span class="papertitle" id="vigor">VIGOR: Zero-Shot Visual Generalization via Latent-Space Consistency in Model-Based Reinforcement Learning</span>
-                </a>
-                <br>
-                <strong>Mingyu Park*</strong>,
-                <a href="https://urobot.kaist.ac.kr/url_teams/mr-samyeul-noh/">Samyeul Noh*</a>,
-                <a href="https://urobot.kaist.ac.kr/url_teams/prof-hyunmyung/">Hyun Myung†</a>,
-                <a href="https://sites.google.com/site/donghwanleehome/pi">Donghwan Lee†</a>
-                <br>
-                <em>NeurIPS</em>, 2026 (* equal contribution, † equal advising)
-                <br>
-                <a href="https://arxiv.org/abs/2610.02801">paper</a>
-                /
-                <a href="vigor-gen.github.io">site</a>
-                <p>
-                    Model-based RL (MBRL) demonstrates strong sample efficiency by leveraging the synthetic trajectories from the learned transition model. However, current MBRL lacks visual generalization when unseen visual input is given to the model, limiting further deployment.
-                    VIGOR achieves zero-shot generalization to unseen visual distractions while preserving high sample efficiency, building upon <strong><a href="https://www.tdmpc2.com/" style="color: red">TD-MPC2</a></strong> and <strong><a href="https://danijar.com/dreamerv3" style="color: red">DreamerV3</a></strong>, which are the most popular MBRL baselines.
-                </p>
-              </td>
-            </tr>
+        <article class="entry pub featured" id="vigor">
+          <div class="pub-media">
+            <img src="assets/img/vigor.png" alt="VIGOR thumbnail">
+            <video muted autoplay loop playsinline>
+              <source src="assets/img/vigor.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="pub-body">
+            <a href="https://vigor-gen.github.io">
+              <span class="papertitle">VIGOR: Zero-Shot Visual Generalization via Latent-Space Consistency in Model-Based Reinforcement Learning</span>
+            </a>
+            <p class="pub-authors">
+              <span class="me">Mingyu Park*</span>,
+              <a href="https://urobot.kaist.ac.kr/url_teams/mr-samyeul-noh/">Samyeul Noh*</a>,
+              <a href="https://urobot.kaist.ac.kr/url_teams/prof-hyunmyung/">Hyun Myung†</a>,
+              <a href="https://sites.google.com/site/donghwanleehome/pi">Donghwan Lee†</a>
+            </p>
+            <p class="pub-venue"><em>NeurIPS</em>, 2026 (* equal contribution, † equal advising)</p>
+            <p class="pub-links">
+              <a class="pub-link" href="https://arxiv.org/abs/2610.02801"><img src="assets/img/icon/paper.png" alt="" aria-hidden="true">paper</a>
+              <a class="pub-link" href="https://vigor-gen.github.io"><img src="assets/img/icon/site.svg" alt="" aria-hidden="true">site</a>
+              <a class="pub-link" href="https://vigor-gen/tdmpc2_vigor.git"><img src="assets/img/icon/github.png" alt="" aria-hidden="true">code</a>
+            </p>
+            <p class="pub-desc">
+              Model-based RL (MBRL) demonstrates strong sample efficiency by leveraging the synthetic trajectories from the learned transition model. However, current MBRL lacks visual generalization when unseen visual input is given to the model, limiting further deployment.
+              VIGOR achieves zero-shot generalization to unseen visual distractions while preserving high sample efficiency, building upon <span class="accent"><a href="https://www.tdmpc2.com/">TD-MPC2</a></span> and <span class="accent"><a href="https://danijar.com/dreamerv3">DreamerV3</a></span>, which are the most popular MBRL baselines.
+            </p>
+          </div>
+        </article>
 
-            <tr bgcolor="#ffffd0">
-              <td style="padding:20px;width:25%;vertical-align:middle">
-                <div class="one" onmouseout="psqn_stop()" onmouseover="psqn_start()">
-                  <div class="two" id='psqn_image'><video width="100%" height="100%" object-fit="cover" muted autoplay loop>
-                    <source src="assets/img/psqn.mp4" type="video/mp4">
-                      Your browser does not support the video tag.
-                    </video>
-                  </div>
-                  <img src='assets/img/psqn.png' width="100%" height="100%" object-fit="cover">
-                </div>
-                <script type="text/javascript">
-                  function psqn_start() {
-                    document.getElementById('psqn_image').style.opacity = "1";
-                  }
+        <article class="entry pub featured" id="psqn">
+          <div class="pub-media">
+            <img src="assets/img/psqn.png" alt="PSQN thumbnail">
+            <video muted autoplay loop playsinline>
+              <source src="assets/img/psqn.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="pub-body">
+            <a href="http://sites.google.com/view/psqn">
+              <span class="papertitle">Pretraining a Shared Q-Network for Data-Efficient Offline Reinforcement Learning</span>
+            </a>
+            <p class="pub-authors">
+              <a href="https://openreview.net/profile?id=~Jongchan_Park4">Jongchan Park*</a>,
+              <span class="me">Mingyu Park*</span>,
+              <a href="https://sites.google.com/site/donghwanleehome/pi">Donghwan Lee†</a>
+            </p>
+            <p class="pub-venue"><em>NeurIPS</em>, 2025 (* equal contribution)</p>
+            <p class="pub-links">
+              <a class="pub-link" href="https://proceedings.neurips.cc/paper_files/paper/2025/file/bd58c2ce8bcd01727ea3d060a6e297a5-Paper-Conference.pdf"><img src="assets/img/icon/paper.png" alt="" aria-hidden="true">paper</a>
+              <a class="pub-link" href="http://sites.google.com/view/psqn"><img src="assets/img/icon/site.svg" alt="" aria-hidden="true">site</a>
+            </p>
+            <p class="pub-desc">
+              Pretraining a shared $Q$-network with a supervised regression task significantly improves the performance of existing offline RL methods,
+              demonstrating a strong data efficiency only with <span class="accent">10%</span> of a dataset on the D4RL benchmark.
+            </p>
+          </div>
+        </article>
 
-                  function psqn_stop() {
-                    document.getElementById('psqn_image').style.opacity = "0";
-                  }
-                  psqn_stop()
-                </script>
-              </td>
-              <td style="padding:20px;width:75%;vertical-align:middle">
-                <a href="http://sites.google.com/view/psqn">
-                  <span class="papertitle" id="psqn">Pretraining a Shared Q-Network for Data-Efficient Offline Reinforcement Learning</span>
-                </a>
-                <br>
-                <a href="https://openreview.net/profile?id=~Jongchan_Park4">Jongchan Park*</a>,
-                <strong>Mingyu Park*</strong>,
-                <a href="https://sites.google.com/site/donghwanleehome/pi">Donghwan Lee†</a>
-                <br>
-                <em>NeurIPS</em>, 2025 (* equal contribution)
-                <br>
-                <a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/bd58c2ce8bcd01727ea3d060a6e297a5-Paper-Conference.pdf">paper</a>
-                /
-                <a href="http://sites.google.com/view/psqn">site</a>
-                <p>
-                  Pretraining a shared $Q$-network with a supervised regression task significantly improves the performance of existing offline RL methods,
-                  demonstrating a strong data efficiency only with <font color="red"><strong>10%</strong></font> of a dataset on the D4RL benchmark.
-                </p>
-              </td>
-            </tr>
-    
-            <tr bgcolor="#ffffd0">
-              <td style="padding:20px;width:25%;vertical-align:middle">
-                <div class="one" onmouseout="rhqp_stop()" onmouseover="rhqp_start()">
-                  <div class="two" id='rhqp_image'><video width="100%" height="100%" object-fit="cover" muted autoplay loop>
-                    <source src="assets/img/rhqp.mp4" type="video/mp4">
-                      Your browser does not support the video tag.
-                    </video>
-                  </div>
-                  <img src='assets/img/rhqp.png' width="100%" height="100%" object-fit="cover">
-                </div>
-                <script type="text/javascript">
-                  function rhqp_start() {
-                    document.getElementById('rhqp_image').style.opacity = "1";
-                  }
+        <article class="entry pub featured" id="rhqp">
+          <div class="pub-media">
+            <img src="assets/img/rhqp.png" alt="rHQP thumbnail">
+            <video muted autoplay loop playsinline>
+              <source src="assets/img/rhqp.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="pub-body">
+            <a href="http://mngupark.github.io/rhqp">
+              <span class="papertitle">Computational Cost Reduction Method for HQP-based Hierarchical Controller for Articulated Robot</span>
+            </a>
+            <p class="pub-authors">
+              <span class="me">Mingyu Park</span>,
+              <a href="https://sites.google.com/view/kist-arc/home/people#h.so392lublzio">Dongwhan Kim</a>,
+              <a href="https://scholar.google.com/citations?hl=en&user=hEnok94AAAAJ">Yongwhan Oh</a>,
+              <a href="https://sites.google.com/view/kist-arc/home/people#h.2ttiu6fl16v6">Yisoo Lee†</a>
+            </p>
+            <p class="pub-venue"><em>KROS</em>, 2022</p>
+            <p class="pub-links">
+              <a class="pub-link" href="https://koreascience.kr/article/JAKO202209065708448.pdf"><img src="assets/img/icon/paper.png" alt="" aria-hidden="true">paper</a>
+              <a class="pub-link" href="http://mngupark.github.io/rhqp"><img src="assets/img/icon/site.svg" alt="" aria-hidden="true">site</a>
+            </p>
+            <p class="pub-desc">
+              Reduced hierarchical quadratic programming (rHQP) is an optimal real-time controller for articulated redundant dual-arm manipulators.
+              rHQP solves about <span class="accent">x2.44</span> faster than the conventional HQP on average.
+            </p>
+          </div>
+        </article>
+      </section>
 
-                  function rhqp_stop() {
-                    document.getElementById('rhqp_image').style.opacity = "0";
-                  }
-                  rhqp_stop()
-                </script>
-              </td>
-              <td style="padding:20px;width:75%;vertical-align:middle">
-                <a href="http://mngupark.github.io/rhqp">
-                  <span class="papertitle" id="rhqp">Computational Cost Reduction Method for HQP-based Hierarchical Controller for Articulated Robot</span>
-                </a>
-                <br>
-                <strong>Mingyu Park</strong>,
-                <a href="https://sites.google.com/view/kist-arc/home/people#h.so392lublzio">Dongwhan Kim</a>,
-                <a href="https://scholar.google.com/citations?hl=en&user=hEnok94AAAAJ">Yongwhan Oh</a>,
-                <a href="https://sites.google.com/view/kist-arc/home/people#h.2ttiu6fl16v6">Yisoo Lee†</a>
-                <br>
-                <em>KROS</em>, 2022
-                <br>
-                <a href="https://koreascience.kr/article/JAKO202209065708448.pdf">paper</a>
-                /
-                <a href="http://mngupark.github.io/rhqp">site</a>
-                <p>
-                  Reduced hierarchical quadratic programming (rHQP) is an optimal real-time controller for articulated redundant dual-arm manipulators.
-                  rHQP solves about <font color="red"><strong>x2.44</strong></font> faster than the conventional HQP on average.
-                </p>
-              </td>
-            </tr>
+      <!-- ================= Education ================= -->
+      <section class="section">
+        <h2 class="section-title">Education</h2>
 
-          </tbody></table>
+        <div class="entry">
+          <div class="entry-logo"><img class="logo-wide" src="assets/img/logo/kaist_logo_trans.png" alt="KAIST logo"></div>
+          <div>
+            <p><a href="https://www.kaist.ac.kr/en/">KAIST</a> (Korea Advanced Institute of Science and Technology) <span class="entry-meta">(Mar. 2023 - Feb. 2025)</span></p>
+            <p>M.S. in Robotics Program<br>
+              <a href="data/mingyupark_master_thesis.pdf">Thesis</a>: Model-based Reinforcement Learning with Improved Observational Generalization.</p>
+          </div>
+        </div>
 
-          <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
-            <tr>
-              <td>
-                <h2>Education</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table width="100%" align="center" border="0" cellpadding="20"><tbody>
-            <tr>
-              <td style="padding:20px;width:25%;vertical-align:middle"><img src="assets/img/logo/kaist_logo_trans.png" width="100%"></td>
-              <td width="75%" valign="center">
-                <p><a href="https://www.kaist.ac.kr/en/">KAIST</a>(Korea Advanced Institute of Science and Technology) (Mar. 2023 - Feb. 2025)</p>
-                <p>M.S. in Robotics Program<br>
-                  <a href="data/mingyupark_master_thesis.pdf">Thesis</a>: Model-based Reinforcement Learning with Improved Observational Generalization.</p>
-              </td>
-            </tr>
-            <tr>
-              <td style="padding:20px;width:25%;vertical-align:middle"><img src="assets/img/logo/kwangwoon_logo_trans.png" width="100%"></td>
-              <td width="75%" valign="center">
-                <p><a href="https://www.kw.ac.kr/en/">Kwangwoon University</a> (Mar. 2017 - Feb. 2023)</p>
-                <p>B.S. in Robotics Engineering<br>
-                Military service (Mar. 2018 - Nov. 2019)</p>
-              </td>
-            </tr>
-          </tbody></table>
+        <div class="entry">
+          <div class="entry-logo"><img class="logo-wide" src="assets/img/logo/kwangwoon_logo_trans.png" alt="Kwangwoon University logo"></div>
+          <div>
+            <p><a href="https://www.kw.ac.kr/en/">Kwangwoon University</a> <span class="entry-meta">(Mar. 2017 - Feb. 2023)</span></p>
+            <p>B.S. in Robotics Engineering<br>
+              Military service (Mar. 2018 - Nov. 2019)</p>
+          </div>
+        </div>
+      </section>
 
-          <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
-            <tr>
-              <td>
-                <h2>Work experiences</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table width="100%" align="center" border="0" cellpadding="20"><tbody>
-            <tr>
-              <td style="padding:20px;width:25%;vertical-align:middle"><img src="assets/img/logo/etri_logo_trans.png" height="80px" style="margin-left:auto;margin-right:auto;display:block;"></td>
-              <td width="75%" valign="center">
-                <p><a href="https://www.etri.re.kr/eng/main/main.etri">ETRI</a>(Electronics and Telecommunications Research Institute)<br>(Sep. 2025 - Sep. 2027(expected))</p>
-                <p>Post-master's researcher at Digital Convergence Research Laboratory<br>
-              </td>
-            </tr>
-            <tr>
-              <td style="padding:20px;width:25%;vertical-align:middle"><img src="assets/img/logo/snu_logo_trans.png" height="80px" style="margin-left:auto;margin-right:auto;display:block;"></td>
-              <td width="75%" valign="center">
-                <p><a href="https://en.snu.ac.kr/">SNU</a> (Seoul National University) (Jan. 2022 - Oct. 2022)</p>
-                <p>Undergraduate Research intern advised by <a href="http://dyros.snu.ac.kr/team/jaeheung-park/">Prof. Jaeheung Park</a>.<br>
-                  Investigated a <b>mobile robot navigation system</b> using <b>SLAM and extended Kalman filter</b>.</p>
-                <p>Check details at <a href="https://mngupark.github.io/personal_projects/#dyros">project page</a>!</p>
-              </td>
-            </tr>
-            <tr>
-              <td style="padding:20px;width:25%;vertical-align:middle"><img src="assets/img/logo/kist_logo.jpg" height="80px" style="margin-left:auto;margin-right:auto;display:block;"></td>
-              <td width="75%" valign="center">
-                <p><a href="https://kist.re.kr/eng/">KIST</a>(Korea Institute of Science and Technology) (Jun. 2021 - Dec. 2021)</p>
-                <p>Undergraduate Research Assistant advised by <a href="https://sites.google.com/view/kist-arc/home">Dr. Yisoo Lee</a>.<br>
-                  Implemented an <b>optimal control</b> system of the <a href="https://mngupark.github.io/#rhqp"> fixed‑base redundant dual‑arm manipulators</a>.</p>
-              </td>
-            </tr>
-          </tbody></table>
+      <!-- ================= Work experiences ================= -->
+      <section class="section">
+        <h2 class="section-title">Work experiences</h2>
 
-          <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
-            <tr>
-              <td>
-                <h2>Academic Services</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table width="100%" align="center" border="0" cellpadding="20"><tbody>
-            <tr>
-              <td style="padding:0px;padding-left:20px;padding-right:20px;width:100%;vertical-align:middle">
-                <dl>
-                  <dt><h3>Reviewer</h3></dt>
-                  <dd><b>ICLR, ICML, NeurIPS 2026, 2027</b></dd>
-                  <dt><h3>Top Reviewer</h3></dt>
-                  <dd><a href="https://icml.cc/Conferences/2026/ProgramCommittee\#gold"><b>ICML 2026</b></a></dd>
-                </dl>
-              </td>
-            </tr>
-          </tbody></table>
+        <div class="entry">
+          <div class="entry-logo"><img src="assets/img/logo/etri_logo_trans.png" alt="ETRI logo"></div>
+          <div>
+            <p><a href="https://www.etri.re.kr/eng/main/main.etri">ETRI</a> (Electronics and Telecommunications Research Institute)<br>
+              <span class="entry-meta">(Sep. 2025 - Sep. 2027 (expected))</span></p>
+            <p>Post-master's researcher at Digital Convergence Research Laboratory</p>
+          </div>
+        </div>
 
-          <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
-            <tr>
-              <td>
-                <h2>Leadership & Training</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table width="100%" align="center" border="0" cellpadding="20"><tbody>
-            <tr>
-              <td style="padding:20px;width:25%;vertical-align:middle"><img src="assets/img/logo/sdu_logo_trans.png" height="80px" style="margin-left:auto;margin-right:auto;display:block;"></td>
-              <td width="75%" valign="center">
-                <b>University of Southern Denmark</b>
-                <p><a href="https://robotelite.sdu.dk/">International Elite Summer School</a> in Robotics & Entrepreneurship (Aug. 2023).</p>
-                <p>Participated in the summer school to have a better academic knowledge of robotics, regarding advanced techniques for designing robotic systems and entrepreneurship in robotic startup companies (e.g. <a href="https://www.universal-robots.com/">Universal Robots</a>) in Denmark.</p>
-                <p>Enlarged an international network with peer students engaging in robotic innovation from diverse countries</p>
-              </td>
-            </tr>
-            <tr>
-              <td style="padding:20px;width:25%;vertical-align:middle"><img src="assets/img/logo/baram_logo_trans.png" width="160px" style="margin-left:auto;margin-right:auto;display:block;"></td>
-              <td width="75%" valign="center">
-                <b>Kwangwoon university</b>
-                <p>Coordinator (2022), Member (2020-2021), <a href="https://cafe.naver.com/roboticsbaram">BARAM</a> (Robotics Academic Group)</p>
-                <p>Served as a club director for members by organizing an annual exhibition of hand-crafted robots.</p>
-                <p>Organized academic seminars on robotics, mentored freshmen, and participated in semester-long robot projects</p>
-                <p>Check details at <a href="https://mngupark.github.io/personal_projects/#baram">project page</a>!</p>
-              </td>
-            </tr>
-          </tbody></table>
-          
-          <!--<table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
-            <tr>
-              <td>
-                <h2>Awards & Honors</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table width="100%" align="center" border="0" cellpadding="20"><tbody>
-            <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-                <h3 style="margin-top:0;">Awards</h3>
-                <dl style="margin-left:20px;margin-bottom:0;margin-top:0;">
-                  <dt style="margin-top:10px;"><b>KAIST Support Scholarship</b></dt>
-                  <dd style="margin-left:20px;">Full tuition and living expenses support for graduate study (2023 - 2025).</dd>
-                  <dt style="margin-top:10px;"><b>Academic Excellence Scholarship</b></dt>
-                  <dd style="margin-left:20px;">Half tuition for undergraduate study (FA 2022).</dd>
-                  <dd style="margin-left:20px;">Half tuition for undergraduate study (FA 2021).</dd>
-                  <dd style="margin-left:20px;">Full tuition for undergraduate study (SP 2021).</dd>
-                  <dd style="margin-left:20px;">Quarter tuition for undergraduate study (FA 2020).</dd>
-                  <dt style="margin-top:10px;"><b>Kwangwoon Dream</b></dt>
-                  <dd style="margin-left:20px;">Half tuition of admission scholarship for undergraduate study (SP & FA 2017).</dd>
-                </dl>
-                <h3>Honors</h3>
-                <dl style="margin-left:20px;margin-bottom:0;margin-top:0;">
-                  <dt style="margin-top:10px;"><b>Dean's List</b></dt>
-                  <dd style="margin-left:20px;">Academic excellence honor for undergraduate study (<a href="data/2021-SP Dean's List.jpg">SP 2021</a>).</dd>
-                  <dd style="margin-left:20px;">Academic excellence honor for undergraduate study (<a href="data/2020-FA Dean's List.jpg">FA 2020</a>).</dd>
-                </dl>
-              </td>
-            </tr>
-            
-          </tbody></table> -->
+        <div class="entry">
+          <div class="entry-logo"><img src="assets/img/logo/snu_logo_trans.png" alt="SNU logo"></div>
+          <div>
+            <p><a href="https://en.snu.ac.kr/">SNU</a> (Seoul National University) <span class="entry-meta">(Jan. 2022 - Oct. 2022)</span></p>
+            <p>Undergraduate Research intern advised by <a href="http://dyros.snu.ac.kr/team/jaeheung-park/">Prof. Jaeheung Park</a>.<br>
+              Investigated a <b>mobile robot navigation system</b> using <b>SLAM and extended Kalman filter</b>.</p>
+            <p>Check details at <a href="https://mngupark.github.io/personal_projects/#dyros">project page</a>!</p>
+          </div>
+        </div>
 
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:0px">
-                <br>
-                <p style="text-align:center;font-size:small;">
-                  Template is borrowed from <a href="https://github.com/jonbarron/website">here</a>.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-        </td>
-      </tr>
-    </table>
+        <div class="entry">
+          <div class="entry-logo"><img src="assets/img/logo/kist_logo.jpg" alt="KIST logo"></div>
+          <div>
+            <p><a href="https://kist.re.kr/eng/">KIST</a> (Korea Institute of Science and Technology) <span class="entry-meta">(Jun. 2021 - Dec. 2021)</span></p>
+            <p>Undergraduate Research Assistant advised by <a href="https://sites.google.com/view/kist-arc/home">Dr. Yisoo Lee</a>.<br>
+              Implemented an <b>optimal control</b> system of the <a href="#rhqp">fixed‑base redundant dual‑arm manipulators</a>.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Academic services ================= -->
+      <section class="section">
+        <h2 class="section-title">Academic Services</h2>
+        <dl class="services">
+          <dt><h3 class="subsection-title">Reviewer</h3></dt>
+          <dd>ICLR, ICML, NeurIPS 2026, 2027</dd>
+          <dt><h3 class="subsection-title">Top Reviewer</h3></dt>
+          <dd><a href="https://icml.cc/Conferences/2026/ProgramCommittee#gold">ICML 2026</a></dd>
+        </dl>
+      </section>
+
+      <!-- ================= Leadership & Training ================= -->
+      <section class="section">
+        <h2 class="section-title">Leadership &amp; Training</h2>
+
+        <div class="entry">
+          <div class="entry-logo"><img src="assets/img/logo/sdu_logo_trans.png" alt="University of Southern Denmark logo"></div>
+          <div>
+            <p class="entry-title">University of Southern Denmark</p>
+            <p><a href="https://robotelite.sdu.dk/">International Elite Summer School</a> in Robotics &amp; Entrepreneurship (Aug. 2023).</p>
+            <p>Participated in the summer school to have a better academic knowledge of robotics, regarding advanced techniques for designing robotic systems and entrepreneurship in robotic startup companies (e.g. <a href="https://www.universal-robots.com/">Universal Robots</a>) in Denmark.</p>
+            <p>Enlarged an international network with peer students engaging in robotic innovation from diverse countries</p>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-logo"><img class="logo-wide" src="assets/img/logo/baram_logo_trans.png" alt="BARAM logo"></div>
+          <div>
+            <p class="entry-title">Kwangwoon university</p>
+            <p>Coordinator (2022), Member (2020-2021), <a href="https://cafe.naver.com/roboticsbaram">BARAM</a> (Robotics Academic Group)</p>
+            <p>Served as a club director for members by organizing an annual exhibition of hand-crafted robots.</p>
+            <p>Organized academic seminars on robotics, mentored freshmen, and participated in semester-long robot projects</p>
+            <p>Check details at <a href="https://mngupark.github.io/personal_projects/#baram">project page</a>!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Awards & Honors (hidden) =================
+      <section class="section">
+        <h2 class="section-title">Awards &amp; Honors</h2>
+        <h3 class="subsection-title">Awards</h3>
+        <dl class="services">
+          <dt><b>KAIST Support Scholarship</b></dt>
+          <dd>Full tuition and living expenses support for graduate study (2023 - 2025).</dd>
+          <dt><b>Academic Excellence Scholarship</b></dt>
+          <dd>Half tuition for undergraduate study (FA 2022).</dd>
+          <dd>Half tuition for undergraduate study (FA 2021).</dd>
+          <dd>Full tuition for undergraduate study (SP 2021).</dd>
+          <dd>Quarter tuition for undergraduate study (FA 2020).</dd>
+          <dt><b>Kwangwoon Dream</b></dt>
+          <dd>Half tuition of admission scholarship for undergraduate study (SP & FA 2017).</dd>
+        </dl>
+        <h3 class="subsection-title">Honors</h3>
+        <dl class="services">
+          <dt><b>Dean's List</b></dt>
+          <dd>Academic excellence honor for undergraduate study (<a href="data/2021-SP Dean's List.jpg">SP 2021</a>).</dd>
+          <dd>Academic excellence honor for undergraduate study (<a href="data/2020-FA Dean's List.jpg">FA 2020</a>).</dd>
+        </dl>
+      </section>
+      -->
+
+      <footer class="footer">
+        Template is borrowed from <a href="https://github.com/jonbarron/website">here</a>.
+      </footer>
+    </main>
   </body>
 </html>
