@@ -1,284 +1,193 @@
-
 <!DOCTYPE html>
-<html>
-
-<head lang="en">
+<html lang="en">
+  <head>
     <meta charset="UTF-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Mingyu Park">
 
     <title>Personal research projects</title>
-
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Project pages for personal research.">
 
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1296">
     <meta property="og:image:height" content="840">
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://mngupark.github.io/personal_projects"/>
-    <meta property="og:title" content="Personal research projects" />
-    <meta property="og:description" content="Project pages for personal research." />
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mngupark.github.io/personal_projects">
+    <meta property="og:title" content="Personal research projects">
+    <meta property="og:description" content="Project pages for personal research.">
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Personal research projects" />
-    <meta name="twitter:description" content="Project pages for personal research." />
-    <meta name="twitter:image" content="https://mngupark.github.io/assets/img/icon/favicon/android-chrome-192x192.png" />
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Personal research projects">
+    <meta name="twitter:description" content="Project pages for personal research.">
+    <meta name="twitter:image" content="https://mngupark.github.io/assets/img/icon/favicon/android-chrome-192x192.png">
 
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕹️</text></svg>">
+    <script src="../assets/js/site.js"></script>
+    <link rel="icon" href="../assets/img/icon/favicon/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../assets/img/icon/favicon/favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="apple-touch-icon" href="../assets/img/icon/favicon/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+    <link rel="stylesheet" href="../assets/css/main.css">
+  </head>
 
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.8.0/codemirror.min.css">
-    <link rel="stylesheet" href="css/app.css">
+  <body>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <span class="icon-moon" aria-hidden="true">🌙</span>
+      <span class="icon-sun" aria-hidden="true">☀️</span>
+    </button>
 
-    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <main class="container">
+      <a class="back-link" href="../">← Mingyu Park</a>
 
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.8.0/codemirror.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/1.5.3/clipboard.min.js"></script>
-    
-    <script src="../assets/js/app.js"></script>
-    <script src="../assets/js/video_comparison.js"></script>
-</head>
+      <header class="page-header">
+        <h1 class="page-title">Personal research projects</h1>
+      </header>
 
-<body>
-    <div class="container" id="main">
-        <div class="row">
-            <h2 class="col-md-12 text-center" id="baram" style="font-family: 'Times New Roman', Times, serif">
-                Project conducted at BARAM (Acdaemic Robotics Club at Kwangwoon University)
-            </h2>
-        </div>
+      <!-- ================= BARAM ================= -->
+      <section class="section" id="baram">
+        <h2 class="section-title">Project conducted at BARAM (Acdaemic Robotics Club at Kwangwoon University)</h2>
 
-        <div class="row">
-            <div class="col-md-12 text-center">
-				<table style="width: 100%; border-collapse: collapse; margin-bottom:10px"><tbody>
-                    <tr>
-                        <td style="width:75%;vertical-align:middle">
-                            <h4>QP-based MPC for Differential-Drive Mobile Robot</h4>
-                            <p>Personal project during Sep. - Nov. 2021</p>
-                        </td>
-                        <td style="width:25%;vertical-align:middle">
-                            <ul class="nav nav-pills nav-justified width:75%">
-                                <li>
-                                    <a href="https://github.com/mngupark/qmp">
-                                    <image src="../assets/img/icon/github.png" height="60px">
-                                        <h4><strong>Code</strong></h4>
-                                    </a>
-                                </li>
-                            </ul>
-                        </td>
-                    </tr>
-                  </tbody></table>
+        <article class="project">
+          <div class="project-head">
+            <div>
+              <h3 class="project-title">QP-based MPC for Differential-Drive Mobile Robot</h3>
+              <p class="project-meta">Personal project during Sep. - Nov. 2021</p>
             </div>
-        </div>
+            <p class="pub-links">
+              <a class="pub-link" href="https://github.com/mngupark/qmp"><img src="../assets/img/icon/github.png" alt="" aria-hidden="true">Code</a>
+            </p>
+          </div>
 
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <h3 class="text-center" style="font-size: 32px; font-weight: bold;">
-                    Experimental Results
-                </h3>
-                <table style="width: 80%; border-collapse: collapse; margin: 0px auto; margin-bottom: 10px;">
-                    <tr>
-                        <td style="text-align: center;">
-                            <video id="v0" width="100%" autoplay loop muted>
-                                <source src="img/baram_qmp_real.mp4" type="video/mp4" />
-                            </video>
-                        </td>
-                        <td style="text-align: center;">
-                            <video id="v0" width="100%" autoplay loop muted>
-                                <source src="img/baram_qmp_rviz.mp4" type="video/mp4" />
-                            </video>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td style="text-align: center;">Real-world robot in a small maze</td>
-				        <td style="text-align: center;">Visualized path planner and local MPC controller</td>
-				    </tr>
-                </table>
-                <p class="text-justify lead">
-                    Real-world robot experiments to validate the <b>QP-based MPC controller</b> for a differential-drive mobile robot.
-                    Navigation performance of the robot is evaluated at small maze environment using sensory inputs (e.g. LiDAR and encoder).
-                </p>
-            </div>
-        </div>
+          <h4 class="subheading">Experimental Results</h4>
+          <div class="figure figure-row">
+            <figure class="figure-item">
+              <video autoplay loop muted playsinline>
+                <source src="img/baram_qmp_real.mp4" type="video/mp4">
+              </video>
+              <figcaption>Real-world robot in a small maze</figcaption>
+            </figure>
+            <figure class="figure-item">
+              <video autoplay loop muted playsinline>
+                <source src="img/baram_qmp_rviz.mp4" type="video/mp4">
+              </video>
+              <figcaption>Visualized path planner and local MPC controller</figcaption>
+            </figure>
+          </div>
+          <p class="prose">
+            Real-world robot experiments to validate the <b>QP-based MPC controller</b> for a differential-drive mobile robot.
+            Navigation performance of the robot is evaluated at small maze environment using sensory inputs (e.g. LiDAR and encoder).
+          </p>
 
+          <h4 class="subheading">Description</h4>
+          <p class="prose">
+            This project aims to adopt quadratic programming (QP) based local controller for the differential-drive mobile robot navigation.
+            Commonly, the navigation system of mobile robots consists of two core components: <b>global planner</b> and <b>local controller</b>.
+            Conventional local controller often shows <b>sub-optimal behaviors</b> under dynamic environments (e.g. dynamic obstacles).
+            Optimal controllers like model predictive controller (MPC) are popular at different domains (e.g. manipulators or humanoids),
+            while it's performance is not evaluated well at the <b>mobile robot</b> domain.
+            Through this project, the effectiveness of optimal controller using QP is evaluated for real-world environments.
+          </p>
 
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <h3 class="text-center" style="font-size: 32px; font-weight: bold;">
-                    Description
-                </h3>
-                <p class="text-justify lead">
-                    This project aims to adopt quadratic programming (QP) based local controller for the differential-drive mobile robot navigation.
-                    Commonly, the navigation system of mobile robots consists of two core components: <b>global planner</b> and <b>local controller</b>.
-                    Conventional local controller often shows <b>sub-optimal behaviors</b> under dynamic environments (e.g. dynamic obstacles).
-                    Optimal controllers like model predictive controller (MPC) are popular at different domains (e.g. manipulators or humanoids),
-                    while it's performance is not evaluated well at the <b>mobile robot</b> domain.
-                    Through this project, the effectiveness of optimal controller using QP is evaluated for real-world environments.
-                </p>
-            </div>
-        </div>
-<br>
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <h3 class="text-center" style="font-size: 32px; font-weight: bold;">
-                    Conclusion
-                </h3>
-                <p class="text-justify lead">
-                    Combination of QP-based MPC controller and global planner (i.e A* planner) can navigate the differential-drive mobile robot effectively.
-                    <font color="red"><b>However</b></font>, heavy hand-engineered parameter tuning for MPC controller makes this controller unrealiable to various real-world scenrios.
-                    Furthermore, increased computing budget by optimal controller cause the overall operation time too slow.
-                </p>
-            </div>
-        </div>
-<br>
-        <div class="row">
-            <h2 class="col-md-12 text-center" id="dyros" style="font-family: 'Times New Roman', Times, serif">
-                Projects conducted at DYROS (Dynamic Robotic Systems Lab at Seoul National University)
-            </h2>
-        </div>
+          <h4 class="subheading">Conclusion</h4>
+          <p class="prose">
+            Combination of QP-based MPC controller and global planner (i.e A* planner) can navigate the differential-drive mobile robot effectively.
+            <span class="accent">However</span>, heavy hand-engineered parameter tuning for MPC controller makes this controller unrealiable to various real-world scenrios.
+            Furthermore, increased computing budget by optimal controller cause the overall operation time too slow.
+          </p>
+        </article>
+      </section>
 
-        <div class="row">
-            <div class="col-md-12 text-center">
-				<table style="width: 100%; border-collapse: collapse; margin-bottom:10px"><tbody>
-                    <tr>
-                        <td style="width:75%;vertical-align:middle">
-                            <h4>Efficient map construction and navigation using multiple sensors on a single robot</h4>
-                            <p>Personal project during Jan. - Jun. 2022</p>
-                        </td>
-                        <td style="width:25%;vertical-align:middle">
-                            <ul class="nav nav-pills nav-justified width:75%">
-                                <li>
-                                    <a href="https://github.com/mngupark/gazebo_ros_2d_map_plugin">
-                                    <image src="../assets/img/icon/github.png" height="60px">
-                                        <h4><strong>Gazebo map plugin</strong></h4>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="https://github.com/mngupark/husky">
-                                    <image src="../assets/img/icon/github.png" height="60px">
-                                        <h4><strong>Husky A200 robot</strong></h4>
-                                    </a>
-                                </li>
-                            </ul>
-                        </td>
-                    </tr>
-                  </tbody></table>
-            </div>
-        </div>
+      <!-- ================= DYROS ================= -->
+      <section class="section" id="dyros">
+        <h2 class="section-title">Projects conducted at DYROS (Dynamic Robotic Systems Lab at Seoul National University)</h2>
 
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <h3 class="text-center" style="font-size: 32px; font-weight: bold;">
-                    Experimental Results
-                </h3>
-                <table style="width: 80%; border-collapse: collapse; margin: 0px auto; margin-bottom: 10px;">
-                    <tr>
-                        <td style="text-align: center;">
-                            <video id="v1" width="100%" autoplay loop muted>
-                                <source src="img/encoder_alone_no_slam_4x.mp4" type="video/mp4" />
-                            </video>
-                        </td>
-                        <td style="text-align: center;">
-                            <video id="v1" width="100%" autoplay loop muted>
-                                <source src="img/encoder_imu_4x.mp4" type="video/mp4" />
-                            </video>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td style="text-align: center;">When only motor encoders are used (SLAM X)</td>
-				        <td style="text-align: center;">When motor encoders and LiDAR sensors are used (SLAM O)</td>
-				    </tr>
-                </table>
-                <p class="text-justify lead">
-                    Real-world robot experiments to evaluate the effect of <b>LiDAR SLAM</b> on mobile robot localization.
-                    The occupancy grid map was pre-generated by <b>multiple LiDAR sensors</b>.
-                </p>
-                <table style="width: 80%; border-collapse: collapse; margin: 0px auto; margin-bottom: 10px;">
-                    <tr>
-                        <td style="text-align: center;">
-                            <video id="v1" width="50%" autoplay loop muted>
-                                <source src="img/map_building_x8.mp4" type="video/mp4" />
-                            </video>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td style="text-align: center;">Building an occupancy map using LiDAR sensor</td>
-				    </tr>
-                </table>
-                <p class="text-justify lead">
-                    An occupancy grid map was generated using SICK LiDAR sensor.
-                </p>
+        <article class="project">
+          <div class="project-head">
+            <div>
+              <h3 class="project-title">Efficient map construction and navigation using multiple sensors on a single robot</h3>
+              <p class="project-meta">Personal project during Jan. - Jun. 2022</p>
             </div>
-        </div>
+            <p class="pub-links">
+              <a class="pub-link" href="https://github.com/mngupark/gazebo_ros_2d_map_plugin"><img src="../assets/img/icon/github.png" alt="" aria-hidden="true">Gazebo map plugin</a>
+              <a class="pub-link" href="https://github.com/mngupark/husky"><img src="../assets/img/icon/github.png" alt="" aria-hidden="true">Husky A200 robot</a>
+            </p>
+          </div>
 
+          <h4 class="subheading">Experimental Results</h4>
+          <div class="figure figure-row">
+            <figure class="figure-item">
+              <video autoplay loop muted playsinline>
+                <source src="img/encoder_alone_no_slam_4x.mp4" type="video/mp4">
+              </video>
+              <figcaption>When only motor encoders are used (SLAM X)</figcaption>
+            </figure>
+            <figure class="figure-item">
+              <video autoplay loop muted playsinline>
+                <source src="img/encoder_imu_4x.mp4" type="video/mp4">
+              </video>
+              <figcaption>When motor encoders and LiDAR sensors are used (SLAM O)</figcaption>
+            </figure>
+          </div>
+          <p class="prose">
+            Real-world robot experiments to evaluate the effect of <b>LiDAR SLAM</b> on mobile robot localization.
+            The occupancy grid map was pre-generated by <b>multiple LiDAR sensors</b>.
+          </p>
 
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <h3 class="text-center" style="font-size: 32px; font-weight: bold;">
-                    Description
-                </h3>
-                <p class="text-justify lead">
-                    This project aims to justify the effect of <b>multiple LiDAR SLAM</b> for mobile robot localization.
-                    Simultaneous localization and mapping (<b>SLAM</b>) can generate precise maps using sensors (camera or LiDAR) for the navigation.
-                    <font color="red">However</font>, it is still open challenge that creating high-precise map while reducing computational cost.
-                    Furthermore, the mobile robot often uses a single sensor to generate an occupancy map.
-                    Through this project, the relation between the number of sensors and the performance of SLAM is studied
-                    for mobile robot navigation.
-                </p>
-            </div>
+          <figure class="figure medium">
+            <video autoplay loop muted playsinline>
+              <source src="img/map_building_x8.mp4" type="video/mp4">
+            </video>
+            <figcaption>Building an occupancy map using LiDAR sensor</figcaption>
+          </figure>
+          <p class="prose">
+            An occupancy grid map was generated using SICK LiDAR sensor.
+          </p>
+
+          <h4 class="subheading">Description</h4>
+          <p class="prose">
+            This project aims to justify the effect of <b>multiple LiDAR SLAM</b> for mobile robot localization.
+            Simultaneous localization and mapping (<b>SLAM</b>) can generate precise maps using sensors (camera or LiDAR) for the navigation.
+            <span class="accent">However</span>, it is still open challenge that creating high-precise map while reducing computational cost.
+            Furthermore, the mobile robot often uses a single sensor to generate an occupancy map.
+            Through this project, the relation between the number of sensors and the performance of SLAM is studied
+            for mobile robot navigation.
+          </p>
+
+          <h4 class="subheading">Conclusion</h4>
+          <p class="prose">
+            Using multiple LiDAR sensors don't significantly increase the speed of map generation in general.
+            <span class="accent">However</span>, under complex environments with multiple obstacles,
+            using multiple sensors can enhance the efficiency of SLAM, and not surprisingly, the <b>location of the sensors</b> affects
+            to the performance. It is important to place the multiple sensors where each sensor does not <b>overlap</b> as much as possible.
+            Also, based on experiemntal results, relying on <b>kinematic information using motor encoders</b> shows strong performance on <b>short-term</b> navigation,
+            while <b>using SLAM</b> shows relatively better accuracy on <b>long-term</b> navigation due to accumulated error of encoders.
+          </p>
+        </article>
+      </section>
+
+      <!-- ================= Other experiences ================= -->
+      <section class="section">
+        <h2 class="section-title">Other awesome experiences!</h2>
+        <div class="figure figure-row">
+          <figure class="figure-item">
+            <video autoplay loop muted playsinline>
+              <source src="img/door_experiment.mp4" type="video/mp4">
+            </video>
+            <figcaption>Door-opening mobile manipulation experiment</figcaption>
+          </figure>
+          <figure class="figure-item">
+            <video autoplay loop muted playsinline>
+              <source src="img/motion_capture_experiment.mp4" type="video/mp4">
+            </video>
+            <figcaption>Localization experiment with motion capture sensors</figcaption>
+          </figure>
         </div>
-<br>
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <h3 class="text-center" style="font-size: 32px; font-weight: bold;">
-                    Conclusion
-                </h3>
-                <p class="text-justify lead">
-                    Using multiple LiDAR sensors don't significantly increase the speed of map generation in general.
-                    <font color="red">However</font>, under complex environments with multiple obstacles,
-                    using multiple sensors can enhance the efficiency of SLAM, and not surprisingly, the <b>location of the sensors</b> affects
-                    to the performance. It is important to place the multiple sensors where each sensor does not <b>overlap</b> as much as possible.
-                    Also, based on experiemntal results, relying on <b>kinematic information using motor encoders</b> shows strong performance on <b>short-term</b> navigation,
-                    while <b>using SLAM</b> shows relatively better accuracy on <b>long-term</b> navigation due to accumulated error of encoders.
-                </p>
-            </div>
-        </div>
-<br>
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <h2 class="text-center" style="font-size: 32px; font-weight: bold;">
-                    Other awesome experiences!
-                </h2>
-                <table style="width: 80%; border-collapse: collapse; margin: 0px auto; margin-bottom: 10px;">
-                    <tr>
-                        <td style="text-align: center;">
-                            <video id="v1" width="100%" autoplay loop muted>
-                                <source src="img/door_experiment.mp4" type="video/mp4" />
-                            </video>
-                        </td>
-                        <td style="text-align: center;">
-                            <video id="v1" width="100%" autoplay loop muted>
-                                <source src="img/motion_capture_experiment.mp4" type="video/mp4" />
-                            </video>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td style="text-align: center;">Door-opening mobile manipulation experiment</td>
-				        <td style="text-align: center;">Localization experiment with motion capture sensors</td>
-				    </tr>
-                </table>
-            </div>
-        </div>
-<br>
-        <div class="row">
-            <div class="col-md-12 text-center" bgcolor="#ffffd0">
-                <p style="text-align:center; font-size:small;">
-                    Template is borrowed from <a href="https://github.com/jonbarron/website">here</a>.
-                </p>
-            </div>
-        </div>
-    </div>
-</body>
+      </section>
+
+      <footer class="footer">
+        Template is borrowed from <a href="https://github.com/jonbarron/website">here</a>.
+      </footer>
+    </main>
+  </body>
 </html>

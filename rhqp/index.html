@@ -1,233 +1,154 @@
-
 <!DOCTYPE html>
-<html>
-
-<head lang="en">
+<html lang="en">
+  <head>
     <meta charset="UTF-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Mingyu Park">
 
     <title>Computational Cost Reduction Method for HQP-based Hierarchical Controller for Articulated Robot</title>
-
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Reduced hierarchical quadratic programming (rHQP) is an optimal real-time controller for articulated redundant dual-arm manipulators. rHQP solves about x2.44 faster than the conventional HQP on average.">
 
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1296">
     <meta property="og:image:height" content="840">
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://mngupark.github.io/rhqp"/>
-    <meta property="og:title" content="Computational Cost Reduction Method for HQP-based Hierarchical Controller for Articulated Robot" />
-    <meta property="og:description" content="Reduced hierarchical quadratic programming (rHQP) is an optimal real-time controller for articulated redundant dual-arm manipulators. rHQP solves about faster than the conventional HQP on average." />
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mngupark.github.io/rhqp">
+    <meta property="og:title" content="Computational Cost Reduction Method for HQP-based Hierarchical Controller for Articulated Robot">
+    <meta property="og:description" content="Reduced hierarchical quadratic programming (rHQP) is an optimal real-time controller for articulated redundant dual-arm manipulators. rHQP solves about x2.44 faster than the conventional HQP on average.">
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Computational Cost Reduction Method for HQP-based Hierarchical Controller for Articulated Robot" />
-    <meta name="twitter:description" content="Reduced hierarchical quadratic programming (rHQP) is an optimal real-time controller for articulated redundant dual-arm manipulators. rHQP solves about faster than the conventional HQP on average." />
-    <meta name="twitter:image" content="https://mngupark.github.io/rhqp/img/rhqp.png" />
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Computational Cost Reduction Method for HQP-based Hierarchical Controller for Articulated Robot">
+    <meta name="twitter:description" content="Reduced hierarchical quadratic programming (rHQP) is an optimal real-time controller for articulated redundant dual-arm manipulators. rHQP solves about x2.44 faster than the conventional HQP on average.">
+    <meta name="twitter:image" content="https://mngupark.github.io/rhqp/img/rhqp.png">
 
+    <script src="../assets/js/site.js"></script>
+    <link rel="icon" href="../assets/img/icon/favicon/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../assets/img/icon/favicon/favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="apple-touch-icon" href="../assets/img/icon/favicon/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <script src="https://www.maths.nottingham.ac.uk/plp/pmadw/LaTeXMathML.js"></script>
+  </head>
 
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕹️</text></svg>">
+  <body>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <span class="icon-moon" aria-hidden="true">🌙</span>
+      <span class="icon-sun" aria-hidden="true">☀️</span>
+    </button>
 
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.8.0/codemirror.min.css">
-    <link rel="stylesheet" href="../assets/css/app.css">
+    <main class="container">
+      <a class="back-link" href="../">← Mingyu Park</a>
 
-    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+      <!-- ================= Header ================= -->
+      <header class="page-header">
+        <h1 class="page-title">Computational Cost Reduction Method for HQP-based Hierarchical Controller for Articulated Robot</h1>
+        <p class="page-venue"><em>KROS</em>, 2022</p>
+        <ul class="page-authors">
+          <li><a href="https://mngupark.github.io/">Mingyu Park</a></li>
+          <li><a href="https://sites.google.com/view/kist-arc/home/people#h.so392lublzio">Dongwhan Kim</a></li>
+          <li><a href="https://scholar.google.com/citations?hl=en&user=hEnok94AAAAJ">Yongwhan Oh</a></li>
+          <li><a href="https://sites.google.com/view/kist-arc/home/people#h.2ttiu6fl16v6">Yisoo Lee</a></li>
+        </ul>
+        <p class="page-affiliation">KIST (Korea Institute of Science and Technology)</p>
+        <p class="pub-links">
+          <a class="pub-link" href="https://koreascience.kr/article/JAKO202209065708448.page?&lang=en"><img src="../assets/img/icon/paper.png" alt="" aria-hidden="true">paper</a>
+        </p>
+      </header>
 
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.8.0/codemirror.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/1.5.3/clipboard.min.js"></script>
-    <script type="text/javascript" src="https://www.maths.nottingham.ac.uk/plp/pmadw/LaTeXMathML.js"></script>
-    
-    <script src="../assets/js/app.js"></script>
-    <script src="../assets/js/video_comparison.js"></script>
-</head>
+      <figure class="figure narrow">
+        <video autoplay loop muted playsinline controls>
+          <source src="img/rhqp.mp4" type="video/mp4">
+        </video>
+      </figure>
 
-<body>
-    <div class="container" id="main">
-        <div class="row">
-            <h2 class="col-md-12 text-center" style="font-family: 'Times New Roman', Times, serif">
-                Computational Cost Reduction Method for HQP-based Hierarchical Controller for Articulated Robot<br> 
-                <small>
-                KROS, 2022
-                </small>
-            </h2>
+      <!-- ================= Abstract ================= -->
+      <section class="section">
+        <h2 class="section-title">Abstract</h2>
+        <p class="prose">
+          This paper presents a method that can reduce the computational cost of the hierarchical
+          quadratic programming (HQP)-based robot controller. Hierarchical controllers can effectively manage
+          articulated robots with many degrees of freedom (DoFs) to perform multiple tasks. The HQP-based
+          controller is one of the generic hierarchical controllers that can provide a control solution guaranteeing
+          strict task priority while handling numerous equality and inequality constraints. However, according to
+          a large amount of computation, it can be a burden to use it for real-time control. Therefore, for
+          practical use of the HQP, we propose a method to reduce the computational cost by decreasing the size
+          of the decision variable. The computation time and control performance of the proposed method are
+          evaluated by real robot experiments with a 15 DoFs dual-arm manipulator.
+        </p>
+      </section>
+
+      <!-- ================= Framework ================= -->
+      <section class="section">
+        <h2 class="section-title">Framework</h2>
+        <figure class="figure">
+          <img src="img/rhqp_framework.jpg" alt="Overview of the rHQP algorithm">
+          <figcaption>Overview of the algorithm of the proposed method</figcaption>
+        </figure>
+        <p class="prose">
+          HQP is the process of solving cascade numerical optimization problems using quadratic programming (QP).
+          In the QP, we can minimize quadratic function while satisfying equality and inequality constraints.
+          To reduce the computational cost of HQP controller, we propose a novel method that resizes the decision variables
+          of the controller while satisfying a dynamical relatoinship of the rigid body.
+        </p>
+      </section>
+
+      <!-- ================= Robot platform ================= -->
+      <section class="section">
+        <h2 class="section-title">Robot Platform</h2>
+        <figure class="figure wide">
+          <img src="img/dual_arm_manipulators.jpg" alt="Dual-arm manipulator and its kinematic structure">
+          <figcaption>Dual-arm manipulator (left) and schematic kinematic structure of the robot (right)</figcaption>
+        </figure>
+        <p class="prose">
+          The 15-DoFs dual-arm manipulators have 7 DoFs for each arm and a 1 DoF prismatic joint for vertical motion.
+          The HQP is solved by the library <a href="https://github.com/coin-or/qpOASES">qpOASES</a>, and rigid body dynamics parameters are obtained from the library <a href="https://github.com/rbdl/rbdl">RBDL</a> and URDF model of the robot.
+          <a href="https://eigen.tuxfamily.org/index.php?title=Main_Page">Eigen</a> library is utilized for linear algebra computation.
+          The controller is implemented in the computer with Intel 3.1 GHz hexadecacore processor and 32 GByte memory with Linux and Xenomai for 1 kHz real-time control.
+          For joint torque control, Elmo motor drivers are utilized with an EtherCAT communication interface.
+        </p>
+      </section>
+
+      <!-- ================= Results ================= -->
+      <section class="section">
+        <h2 class="section-title">Experimental Results</h2>
+        <div class="figure figure-row">
+          <figure class="figure-item">
+            <img src="img/rhqp_computation_time.jpg" alt="Computation time plot">
+            <figcaption>Computation time consumed with rHQP (blue), HQP (red), and OSF (yellow)</figcaption>
+          </figure>
+          <figure class="figure-item">
+            <img src="img/rhqp_computation_time_table.jpg" alt="Computation time statistics table">
+            <figcaption>Statistical results of each method</figcaption>
+          </figure>
         </div>
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <ul class="list-inline">
-                    <li>
-                        <a href="https://mngupark.github.io/">
-                          Mingyu Park
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://sites.google.com/view/kist-arc/home/people#h.so392lublzio">
-                          Dongwhan Kim
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://scholar.google.com/citations?hl=en&user=hEnok94AAAAJ">
-                          Yongwhan Oh
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://sites.google.com/view/kist-arc/home/people#h.2ttiu6fl16v6">
-                            Yisoo Lee
-                        </a>
-                    </li>
-                    <br>KIST (Korea Institute of Science and Technology)
-                </ul>
-            </div>
-        </div>
+        <p class="prose">
+          For the comparison of performance, we conduct trajectory tracking experiments.
+          Since the task for comparison is designed to compare the efficiency of computation,
+          all controllers including rHQP, HQP, and operational space formulation (OSF) generate a similar control solution.
+          As a result, rHQP solves about <span class="accent">x2.44</span> faster than the conventional HQP on average.
+        </p>
 
+        <figure class="figure medium">
+          <img src="img/rhqp_inequalilty_constraints.jpg" alt="Joint torque constraint result">
+          <figcaption>Joint torque constraints of the wrist pitch joints and desired joint torque result</figcaption>
+        </figure>
+        <p class="prose">
+          Although the computational cost of rHQP is lower than that of HQP, it is still higher than that of OSF.
+          However, in contrast to OSF, rHQP can satisfy inequality constraints of optimal control problem.
+          To verify this, we conduct an experiment whether rHQP can indeed satisfy joint torque inequality constraints.
+          Our method successfully satisfy the inequality condition that the joint torque of wrist pitch should be bounded to narrow as -2.3 Nm ~ 2.3Nm.
+          As a result, rHQP can solve optimization problem much faster than the previous methods without any sacrification of optimality of the solution.
+        </p>
+      </section>
 
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <ul class="nav nav-pills nav-justified">
-                    <li>
-                        <a href="https://koreascience.kr/article/JAKO202209065708448.page?&lang=en">
-                        <image src="../assets/img/icon/paper.png" height="60px">
-                            <h4><strong>Paper</strong></h4>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-
-
-
-        <div class="row" style="display: flex; justify-content: center;">
-            <div class="col-md-3 text-center">
-                <video id="v0" width="100%" autoplay loop muted controls>
-                  <source src="img/rhqp.mp4" type="video/mp4" />
-                </video>
-            </div>
-        </div>
-
-
-        <div class="row">
-            <div class="col-md-12">
-                <h3 class="text-center" style="font-size: 32px; font-weight: bold;">
-                    Abstract
-                </h3>
-                <p class="text-justify lead">
-                    This paper presents a method that can reduce the computational cost of the hierarchical
-                    quadratic programming (HQP)-based robot controller. Hierarchical controllers can effectively manage
-                    articulated robots with many degrees of freedom (DoFs) to perform multiple tasks. The HQP-based
-                    controller is one of the generic hierarchical controllers that can provide a control solution guaranteeing
-                    strict task priority while handling numerous equality and inequality constraints. However, according to
-                    a large amount of computation, it can be a burden to use it for real-time control. Therefore, for
-                    practical use of the HQP, we propose a method to reduce the computational cost by decreasing the size
-                    of the decision variable. The computation time and control performance of the proposed method are
-                    evaluated by real robot experiments with a 15 DoFs dual-arm manipulator.
-                </p>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <h3 class="text-center" style="font-size: 32px; font-weight: bold;">
-                    Framework
-                </h3>
-				<table style="width: 100%; border-collapse: collapse; margin-bottom:10px">
-				  <tr>
-				    <td style="text-align: center;">
-		                <image src="img/rhqp_framework.jpg" width="80%">
-					</td>
-				  </tr>
-				  <tr>
-				    <td style="text-align: center;">Overview of the algorithm of the proposed method</td>
-				  </tr>
-				</table>
-                <p class="text-justify lead">
-                    HQP is the process of solving cascade numerical optimization problems using quadratic programming (QP).
-                    In the QP, we can minimize quadratic function while satisfying equality and inequality constraints.
-                    To reduce the computational cost of HQP controller, we propose a novel method that resizes the decision variables
-                    of the controller while satisfying a dynamical relatoinship of the rigid body.
-                </p>
-            </div>
-        </div>
-<br>
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <h3 class="text-center" style="font-size: 32px; font-weight: bold;">
-                    Robot Platform
-                </h3>
-				<table style="width: 100%; border-collapse: collapse; margin-bottom:10px">
-				  <tr>
-				    <td style="text-align: center;">
-		                <image src="img/dual_arm_manipulators.jpg" width="60%">
-					</td>
-				  </tr>
-				  <tr>
-				    <td style="text-align: center;">Dual-arm manipulator (left) and schematic kinematic structure of the robot (right)</td>
-				  </tr>
-				</table>
-                <p class="text-justify lead">
-                    The 15-DoFs dual-arm manipulators have 7 DoFs for each arm and a 1 DoF prismatic joint for vertical motion.
-                    The HQP is solved by the library <a href="https://github.com/coin-or/qpOASES" class="lead">qpOASES</a>, and rigid body dynamics parameters are obtained from the library <a href="https://github.com/rbdl/rbdl" class="lead">RBDL</a> and URDF model of the robot.
-                    <a href="https://eigen.tuxfamily.org/index.php?title=Main_Page" class="lead">Eigen</a> library is utilized for linear algebra computation.
-                    The controller is implemented in the computer with Intel 3.1 GHz hexadecacore processor and 32 GByte memory with Linux and Xenomai for 1 kHz real-time control.
-                    For joint torque control, Elmo motor drivers are utilized with an EtherCAT communication interface.
-                </p>
-            </div>
-        </div>
-<br>
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <h3 class="text-center" style="font-size: 32px; font-weight: bold;">
-                    Experimental Results
-                </h3>
-				<table style="width: 60%; border-collapse: collapse; margin: 0px auto; margin-bottom: 10px;">
-				  <tr>
-				    <td style="text-align: center;">
-		                <image src="img/rhqp_computation_time.jpg" width="100%">
-					</td>
-                    <td style="text-align: center;">
-		                <image src="img/rhqp_computation_time_table.jpg" width="100%">
-					</td>
-				  </tr>
-				  <tr>
-				    <td style="text-align: center;">Computation time consumed with rHQP (blue), HQP (red), and OSF (yellow)</td>
-				    <td style="text-align: center;">Statistical results of each method</td>
-				  </tr>
-				</table>
-                <p class="text-justify lead">
-                    For the comparison of performance, we conduct trajectory tracking experiments.
-                    Since the task for comparison is designed to compare the efficiency of computation,
-                    all controllers including rHQP, HQP, and operational space formulation (OSF) generate a similar control solution.
-                    As a result, rHQP solves about <b>x2.44</b> faster than the conventional HQP on average.
-                </p>
-                <table style="width: 60%; border-collapse: collapse; margin: 0px auto; margin-bottom: 10px;">
-				  <tr>
-				    <td style="text-align: center;">
-		                <image src="img/rhqp_inequalilty_constraints.jpg" width="100%">
-					</td>
-				  </tr>
-				  <tr>
-				    <td style="text-align: center;">Joint torque constraints of the wrist pitch joints and desired joint torque result</td>
-				  </tr>
-				</table>
-                <p class="text-justify lead">
-                    Although the computational cost of rHQP is lower than that of HQP, it is still higher than that of OSF.
-                    However, in contrast to OSF, rHQP can satisfy inequality constraints of optimal control problem.
-                    To verify this, we conduct an experiment whether rHQP can indeed satisfy joint torque inequality constraints.
-                    Our method successfully satisfy the inequality condition that the joint torque of wrist pitch should be bounded to narrow as -2.3 Nm ~ 2.3Nm.
-                    As a result, rHQP can solve optimization problem much faster than the previous methods without any sacrification of optimality of the solution.
-                </p>
-            </div>
-        </div>
-<br>
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <h3 class="text-center" style="font-size: 32px; font-weight: bold;">
-                    Citation
-                </h3>
-                <div class="form-group col-md-10 col-md-offset-1 text-left">
-                    <textarea id="bibtex" class="form-control" readonly>
-@article{park2022computational,
+      <!-- ================= Citation ================= -->
+      <section class="section">
+        <h2 class="section-title">Citation</h2>
+        <div class="bibtex">
+          <button class="copy-btn" type="button" data-copy-target="#bibtex">Copy</button>
+<pre><code id="bibtex">@article{park2022computational,
     title={Computational Cost Reduction Method for HQP-based Hierarchical Controller for Articulated Robot},
     author={Park, Mingyu and Kim, Dongwhan and Oh, Yonghwan and Lee, Yisoo},
     journal={The Journal of Korea Robotics Society},
@@ -236,31 +157,21 @@
     pages={16--24},
     year={2022},
     publisher={Korea Robotics Society}
-}
-                    </textarea>
-                </div>
-            </div>
+}</code></pre>
         </div>
-<br>
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <h3 class="text-center" style="font-size: 32px; font-weight: bold;">
-                    Acknowledgements
-                </h3>
-                <p class="text-justify">
-                This project was supported by the Korea Institute of Science, and Technology Institutional Programs under Grant 2E31593.
-                </p>
-            </div>
-        </div>
-<br>
-        <div class="row">
-            <div class="col-md-12 text-center" bgcolor="#ffffd0">
-                <p style="text-align:center; font-size:small;">
-                    Template is borrowed from <a href="https://github.com/jonbarron/website">here</a>.
-                </p>
-            </div>
-        </div>
-    </div>
-<br>
-</body>
+      </section>
+
+      <!-- ================= Acknowledgements ================= -->
+      <section class="section">
+        <h2 class="section-title">Acknowledgements</h2>
+        <p class="prose">
+          This project was supported by the Korea Institute of Science, and Technology Institutional Programs under Grant 2E31593.
+        </p>
+      </section>
+
+      <footer class="footer">
+        Template is borrowed from <a href="https://github.com/jonbarron/website">here</a>.
+      </footer>
+    </main>
+  </body>
 </html>
